@@ -278,6 +278,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ManavSinghla/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ManavSinghla/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/ManavSinghla/LeetCode/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ManavSinghla/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ManavSinghla/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ManavSinghla/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ManavSinghla/LeetCode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -529,6 +530,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1768-merge-strings-alternately](https://github.com/ManavSinghla/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/ManavSinghla/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/ManavSinghla/LeetCode/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ManavSinghla/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ManavSinghla/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ManavSinghla/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/ManavSinghla/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
